@@ -2,11 +2,12 @@
   "manifest_version": 3,
   "name": "LeetCode Smart Sync",
   "version": "1.0",
-  "permissions": ["activeTab"],
+  "permissions": ["activeTab", "scripting"],
   
   "host_permissions": [
   "https://leetcode.com/*",
-  "http://localhost:8080/*"
+  "http://localhost:8080/*",
+  "http://127.0.0.1:8080/*"
 ],
   "content_scripts": [
     {
